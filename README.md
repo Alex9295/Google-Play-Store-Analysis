@@ -77,9 +77,9 @@ text
 GooglePlayStoreAnalysis/
 │
 ├── GooglePlayStoreAnalysis.ipynb  # Main Jupyter notebook with analysis
-├── googleplaystore.csv            # Dataset file (not included in repo)
+├── googleplaystore.csv            # Dataset file 
 ├── README.md                      # This file
-└── images/                        # Generated visualizations (if any)
+└── images/                        # Generated visualizations 
 
 ## 📈 Key Findings
 Data Quality Issues Identified:
